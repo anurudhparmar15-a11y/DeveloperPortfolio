@@ -1,0 +1,21 @@
+==================================================
+ Name    : Anurudh Singh Parmar
+ Roll No : 2601730184
+ Date    : Wed Dec  2 19:44:56 UTC 2026
+==================================================
+
+--- CPU INFORMATION ---
+Model : AMD Ryzen 7 7730U with Radeon Graphics
+Cores : 8
+
+--- MEMORY INFORMATION ---
+Total: 7.4Gi   Used: 1.1Gi
+
+--- TOP 3 PROCESSES BY CPU ---
+anurudh     1809  3.2  2.2 10196248 178072 pts/2 Sl+  18:31   2:23 /home/anurudh/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/node --dns-result-order=ipv4first /home/anurudh/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=true
+anurudh      889  0.4  2.1 1811532 170588 pts/2  Sl+  18:27   0:22 /home/anurudh/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/node /home/anurudh/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/out/server-main.js --host=127.0.0.1 --port=0 --connection-token=1779473668-3688593679-378449542-547986731 --use-host-proxy --without-browser-env-var --disable-websocket-compression --accept-server-license-terms --telemetry-level=all
+anurudh      953  0.3  2.6 18602900 206680 pts/2 Sl+  18:27   0:16 /home/anurudh/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/node /home/anurudh/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/out/bootstrap-fork --type=agentHost --logsPath /home/anurudh/.vscode-server/data/logs/20261202T182730 --user-data-dir /home/anurudh/.vscode-server/data --telemetry-level all
+
+==================================================
+ Report generated successfully
+==================================================
