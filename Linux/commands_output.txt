@@ -1,0 +1,72 @@
+total 140
+drwxr-x--- 19 anurudh anurudh  4096 Dec  2 18:27 .
+drwxr-xr-x  3 root    root     4096 Oct  8 13:54 ..
+-rw-------  1 anurudh anurudh 12215 Dec  2 18:27 .bash_history
+-rw-r--r--  1 anurudh anurudh   220 Oct  8 13:54 .bash_logout
+-rw-r--r--  1 anurudh anurudh  3771 Oct  8 13:54 .bashrc
+drwxr-x---  5 anurudh anurudh  4096 Dec  2 18:27 .cache
+drwxr-x---  5 anurudh anurudh  4096 Dec  2 18:27 .config
+drwx------  3 anurudh anurudh  4096 Dec  2 18:27 .copilot
+drwxr-xr-x  7 anurudh anurudh  4096 Dec  2 16:42 .git
+-rw-r--r--  1 anurudh anurudh   101 Dec  2 13:28 .gitconfig
+-rw-r--r--  1 anurudh anurudh    34 Dec  2 16:38 .gitignore
+-rw-------  1 anurudh anurudh    20 Dec  2 17:00 .lesshst
+drwx------  3 anurudh anurudh  4096 Oct  9 06:56 .local
+-rw-rw-r--  1 anurudh anurudh     0 Dec  2 11:07 .motd_shown
+-rw-r--r--  1 anurudh anurudh   807 Oct  8 13:54 .profile
+drwxr-xr-x  5 anurudh anurudh  4096 Dec  2 18:27 .vscode-server
+-rw-r--r--  1 anurudh anurudh   183 Dec  2 18:27 .wget-hsts
+drwxr-xr-x  2 anurudh anurudh  4096 Dec  1 17:51 API
+drwxr-xr-x  2 anurudh anurudh  4096 Dec  2 16:38 API_Practical
+drwxr-xr-x  3 anurudh anurudh  4096 Dec  1 17:31 Developer-Portfolio-
+drwxr-xr-x  8 anurudh anurudh  4096 Dec  2 18:29 DeveloperPortfolio
+drwxr-xr-x  2 anurudh anurudh  4096 Dec  2 11:11 Linux
+-rw-r--r--  1 anurudh anurudh   820 Dec  2 16:38 MARKDOWN_GUIDE.md
+drwxr-xr-x  2 anurudh anurudh  4096 Dec  1 17:51 Portfolio
+-rw-r--r--  1 anurudh anurudh  1713 Dec  2 16:38 README.md
+drwxr-xr-x  2 anurudh anurudh  4096 Dec  1 17:51 Screenshots
+drwxr-xr-x  2 anurudh anurudh  4096 Dec  1 17:51 ShellScripts
+drwxr-xr-x  2 anurudh anurudh  4096 Oct  9 06:55 appu
+-rw-r--r--  1 anurudh anurudh     0 Oct  9 06:56 appu.txt
+drwxr-xr-x  2 anurudh anurudh  4096 Oct 30 07:06 cse103_backups
+drwxr-xr-x  4 anurudh anurudh  4096 Dec  2 16:38 cse103_lab
+-r-x------  1 anurudh anurudh     0 Oct  9 07:04 file.txt
+-rw-r--r--  1 anurudh anurudh     0 Oct  9 07:05 file1.txt
+-rw-r--r--  1 anurudh anurudh  1071 Dec  2 16:38 git commit -m 
+-rw-r--r--  1 anurudh anurudh    59 Dec  2 16:38 main.py
+-rw-r--r--  1 anurudh anurudh     0 Oct  9 07:03 paaaada.txt
+-r--r--r--  1 anurudh anurudh     0 Oct 29 05:24 perm_test.sh
+-rw-r--r--  1 anurudh anurudh  5645 Dec  2 16:38 users.json
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24568 15564 ?        Ss   18:12   0:01 /sbin/init
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  18:12   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   18:12   0:00 init-watcher
+root           7  0.0  0.0   3852  2448 hvc0     Sl+  18:12   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          53  0.0  0.3  58836 23672 ?        S<s  18:12   0:00 /usr/lib/systemd/systemd-journald
+systemd+      73  0.0  0.1  22416 14444 ?        Ss   18:12   0:00 /usr/lib/systemd/systemd-resolved
+root          95  0.0  0.1  34872 12092 ?        Ss   18:12   0:03 /usr/lib/systemd/systemd-udevd
+root         118  0.0  0.0   2888  1952 ?        Ss   18:12   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         119  0.0  0.0   4472  3096 ?        Ss   18:12   0:00 /usr/sbin/cron -f -P
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         476G  361G  115G  76% /usr/lib/wsl/drivers
+/dev/sdd       1007G  2.3G  954G   1% /
+none            3.8G   40K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  544K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G  100K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G  100K  3.8G   1% /mnt/wslg/doc
+C:\             476G  361G  115G  76% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.8G   12K  3.8G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           763M   12K  763M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       1.1Gi       6.3Gi       4.2Mi       293Mi       6.4Gi
+Swap:          2.0Gi          0B       2.0Gi
